@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mô phỏng biến động giá cổ phiếu bằng Python">
+  <title>Mô phỏng giá cổ phiếu</title>
+  <link rel="stylesheet"
+        href="{{ url_for('static', path='/css/style.css') }}">
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <p class="eyebrow">LẬP TRÌNH PYTHON</p>
+      <h1>Mô phỏng biến động giá cổ phiếu</h1>
+      <p>Quan sát đường giá thay đổi theo thời gian qua video mô phỏng.</p>
+    </div>
+  </header>
+
+  <main class="container grid">
+    <section class="card video-card">
+      <h2>Video mô phỏng</h2>
+      <video controls playsinline preload="metadata"
+             aria-label="Video mô phỏng biến động giá cổ phiếu">
+        <source
+          src="{{ url_for('static', path='/video/animation_gia_co_phieu.mp4') }}"
+          type="video/mp4">
+        Trình duyệt của bạn không hỗ trợ video HTML5.
+      </video>
+    </section>
+
+    <aside class="card">
+      <h2>Cách quan sát</h2>
+      <ol>
+        <li>Theo dõi xu hướng chung của đường giá.</li>
+        <li>Chú ý các đợt tăng, giảm mạnh.</li>
+        <li>So sánh mức biến động giữa các giai đoạn.</li>
+      </ol>
+    </aside>
+  </main>
+</body>
+</html>
